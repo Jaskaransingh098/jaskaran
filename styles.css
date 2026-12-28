@@ -458,7 +458,9 @@ img, svg { display: block; max-width: 100%; }
 .contact__line { display: block; white-space: nowrap; }
 .contact__line--r { text-align: right; font-style: italic; font-variation-settings: 'wdth' 62; }
 .contact__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-bottom: 8vh; }
-.contact__mail { margin-left: auto; font-size: var(--f-lead); font-weight: 500; }
+.contact__details { margin-left: auto; display: flex; flex-direction: column; align-items: flex-end; font-size: var(--f-lead); font-weight: 500; }
+.contact__details a { padding: 4px 0; }
+.contact__details a:hover { text-decoration: underline; text-underline-offset: 4px; }
 .btn {
   display: inline-flex; align-items: center; justify-content: center;
   height: 56px; padding: 0 28px; border-radius: 99px;
@@ -502,7 +504,7 @@ img, svg { display: block; max-width: 100%; }
   .exp__plus { grid-column: 2; grid-row: 1 / 4; }
   .exp__panel > div { padding-left: 0; }
   .tech__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .contact__mail { margin-left: 0; width: 100%; }
+  .contact__details { margin-left: 0; width: 100%; align-items: flex-start; }
 }
 @media (max-width: 560px) {
   .nav__links a:nth-child(3) { display: none; }
